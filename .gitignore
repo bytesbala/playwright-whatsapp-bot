@@ -1,0 +1,7 @@
+# Exclude video recording only
+*.mp4
+
+# Standard Python ignores
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

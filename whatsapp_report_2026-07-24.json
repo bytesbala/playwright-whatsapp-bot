@@ -1,0 +1,38 @@
+[
+    {
+        "excel_row": 2,
+        "name": "@thebalaeffect",
+        "phone": "+91xxxxxxxx44",
+        "action": "send",
+        "status": "success",
+        "message": "Hello Bala",
+        "fetched_message": ""
+    },
+    {
+        "excel_row": 3,
+        "name": "@thebalaeffect",
+        "phone": "+91xxxxxxxx44",
+        "action": "send",
+        "status": "success",
+        "message": "This is the first Playwright Project",
+        "fetched_message": ""
+    },
+    {
+        "excel_row": 4,
+        "name": "@thebalaeffect",
+        "phone": "+91xxxxxxxx44",
+        "action": "send",
+        "status": "success",
+        "message": "You are ready advanced automation",
+        "fetched_message": ""
+    },
+    {
+        "excel_row": 5,
+        "name": "Balaji2",
+        "phone": "+91xxxxxxxx20",
+        "action": "fetch",
+        "status": "success",
+        "message": "",
+        "fetched_message": "Playwright testing 1st Message\n11:19 PM\nPlaywright testing 2nd Message\n11:19 PM\nPlaywright testing 3rd Message\n11:19 PM"
+    }
+]
